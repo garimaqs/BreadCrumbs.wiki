@@ -1,0 +1,1 @@
+These are a minimal set of instructions for web-scraping with selenium in python! 

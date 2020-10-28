@@ -1,6 +1,7 @@
-## [Importing Files](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Importing-and-Reading-Files/)
-## Saving DataFrames to disk
-## Converting objects to DataFrames
+## Pandas
+### [Importing Files](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Importing-and-Reading-Files/)
+### Saving DataFrames to disk
+### Converting objects to DataFrames
 - dictionary
 - list
 - html tables
@@ -8,18 +9,23 @@
 - numpy array
 
 
-## String-based Operations
+### String-based Operations
 - Fuzzy string matching
 - Inferring gender
 
-## Excel-type functions
+### Excel-type functions
 - pivot_table
 - ffill() & bfill()
 
-## Plots
+### Plots
 - Univariate
 - Density Plots
 - Maps & Shapefiles
+
+### Data Exploration
+- Profiling
+- Summary Statistics
+- User-defined functions
 
 ## Web-Scraping
 ### [Selenium](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Selenium)
@@ -29,7 +35,5 @@
 - Pages with dropdown menus
 - Pages with CAPTCHAs
 
-## Data Exploration
-- Profiling
-- Summary Statistics
-- User-defined functions
+## Cluster-Computing
+### [Passwordless login using ssh-key](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Passwordless-SSH-login)

@@ -37,3 +37,4 @@
 
 ## Cluster-Computing
 ### [Passwordless login using ssh-key](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Passwordless-SSH-login)
+### [Miniconda Installation](https://github.com/garimaqs/BreadCrumbs/wiki/miniconda-installation)

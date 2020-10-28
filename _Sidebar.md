@@ -7,10 +7,19 @@
 - pdf tables
 - numpy array
 
-## Data Exploration
-- Profiling
-- Summary Statistics
-- User-defined functions
+
+## String-based Operations
+- Fuzzy string matching
+- Inferring gender
+
+## Excel-type functions
+- pivot_table
+- ffill() & bfill()
+
+## Plots
+- Univariate
+- Density Plots
+- Maps & Shapefiles
 
 ## Web-Scraping
 ### [Selenium](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Selenium)
@@ -19,3 +28,8 @@
 - Pages requiring login
 - Pages with dropdown menus
 - Pages with CAPTCHAs
+
+## Data Exploration
+- Profiling
+- Summary Statistics
+- User-defined functions

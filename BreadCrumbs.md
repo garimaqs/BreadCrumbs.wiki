@@ -1,0 +1,2 @@
+Welcome to BreadCrumbs wiki!
+The objective of this wiki is to be a catch-all for code snippets and functions frequently used while cleaning and reshaping datasets. And also while doing some adjacent stuff such as installing packages, creating environments using the command-line, as well as connecting to hyper computing clusters. 

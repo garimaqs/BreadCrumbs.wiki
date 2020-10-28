@@ -4,6 +4,6 @@
 ## [Selenium](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/Selenium)
 - [Installing webdriver](https://github.com/garimaqs/data_wrangling_with_pandas/wiki/webdriver-installation)
 - Scraping 101
-- Scraping pages requiring login
-- Scraping pages with dropdown menus
-- Scraping in presence of CAPTCHAs
+- Pages requiring login
+- Pages with dropdown menus
+- Pages with CAPTCHAs

@@ -23,7 +23,7 @@
 - Maps & Shapefiles
 
 ### Data Exploration
-- Profiling
+- [Profiling](https://github.com/garimaqs/BreadCrumbs/wiki/EDA)
 - Summary Statistics
 - User-defined functions
 

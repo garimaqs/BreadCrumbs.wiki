@@ -6,9 +6,10 @@ OR <br>
 ```
 brew install wget 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh
+bash Miniconda3-latest-MacOSX-x86_64.sh
 ```
-(replace the link with the appropriate version for your machine from [here](https://docs.conda.io/en/latest/miniconda.html))
-
+(replace the link with the appropriate version for your machine from [here](https://docs.conda.io/en/latest/miniconda.html))<br> 
+Follow the command-line prompts after running the above. 
 # Initiate conda environment from .yml
 ```
 cd dir_containing_yml_file

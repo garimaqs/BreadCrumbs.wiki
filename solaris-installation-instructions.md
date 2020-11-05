@@ -12,3 +12,7 @@ conda init
 exit
 ```
 ***
+```
+conda activate ra-solaris
+pip install .
+```

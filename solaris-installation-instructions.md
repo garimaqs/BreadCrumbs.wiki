@@ -16,3 +16,8 @@ exit
 conda activate ra-solaris
 pip install .
 ```
+***
+```
+pip install opencv-python-headless
+conda install -c conda-forge ipywidgets
+```

@@ -1,5 +1,8 @@
 ## Git
-### [Creating a branch](https://github.com/garimaqs/BreadCrumbs/wiki/Create-a-git-branch)
+### Branching
+#### [Creating a branch](https://github.com/garimaqs/BreadCrumbs/wiki/Create-a-git-branch)
+#### [Merging branch with master]
+#### [Deleting a branch]
 ## Pandas
 ### [Importing Files](https://github.com/garimaqs/BreadCrumbs/wiki/Importing-and-Reading-Files/)
 ### Saving DataFrames to disk

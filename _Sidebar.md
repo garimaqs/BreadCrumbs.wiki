@@ -3,6 +3,9 @@
 #### [Creating a branch](https://github.com/garimaqs/BreadCrumbs/wiki/Create-a-git-branch)
 #### [Merging branch with master]
 #### [Deleting a branch]
+
+## Satellite Image Analysis
+- [Reading in an image](https://github.com/garimaqs/BreadCrumbs/wiki/Reading-a-satellite-image)
 ## Pandas
 ### [Importing Files](https://github.com/garimaqs/BreadCrumbs/wiki/Importing-and-Reading-Files/)
 ### Saving DataFrames to disk

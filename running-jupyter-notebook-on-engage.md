@@ -1,6 +1,6 @@
 # New Method
 
-Go to engaging-ood.mit.edu to interactively access jupyter notebooks. 
+Go to [engaging-ood.mit.edu](https://engaging-ood.mit.edu/pun/sys/dashboard/) to interactively access jupyter notebooks. 
 ***
 
 # Old Method (still functional) 

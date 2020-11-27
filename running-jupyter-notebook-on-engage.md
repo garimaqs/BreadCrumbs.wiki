@@ -1,3 +1,10 @@
+# New Method
+
+Go to engaging-ood.mit.edu to interactively access jupyter notebooks. 
+***
+
+# Old Method (still functional) 
+
 ## STEP 1. Submit the sbatch script for running jupyter notebooks
 
 ```

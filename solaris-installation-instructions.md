@@ -21,6 +21,7 @@ exit
 
 **STEP 3: Activate the solaris environment and install all requirements**
 ```
+cd solaris
 conda activate solaris
 pip install .
 ```

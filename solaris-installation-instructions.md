@@ -25,8 +25,9 @@ cd solaris
 conda activate solaris
 pip install .
 ```
-**STEP 4: Install some probelmatic packages separately**
+**STEP 4: Install some problematic and/or missing packages separately**
 ```
 pip install opencv-python-headless
 conda install -c conda-forge ipywidgets
+conda install scikit-learn
 ```
